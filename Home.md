@@ -1,0 +1,37 @@
+Welcome to the pre-onboarding-11th-3-3 wiki!
+## commit convention
+
+| type | 설명 |
+| -- | -- |
+| Feat | 새로운 기능 추가 |
+| Fix | 버그 수정 |
+| Env | 개발 환경 관련 설정 |
+| Style | 코드 스타일 수정 (세미 콜론, 인텐트 등 스타일적인 부분) |
+| Refactor | 코드 리팩토링 |
+| Design | CSS 등 스타일 추가, 수정 |
+| Comment | 주석 추가, 수정 |
+| Docs | 내부 문서 추가, 수정 |
+| Test | 테스트 코드 추가, 수정 |
+| Chore | 빌드 관련 코드 추가, 수정 |
+| Rename | 파일 및 폴더명 수정 |
+| Remove | 파일 삭제 |
+
+```
+ex) git commit -m "Feat: 로그인 기능구현 완료"
+```
+
+## coding convention
+- 스타일 컴포넌트 뒤에는 'Style', interface 뒤에는 Type을 작성한다.
+
+## git flow branch 전략
+
+[클릭해서 git flow와 사용방법에 대해 알아보기](https://www.notion.so/Git-flow-1c9bcde1b4c1451697e29884c528149d?pvs=4)
+
+### 🔎 Work flow
+- 공동 저장소를 개인 원격 저장소로 fork 한다.
+- origin(개인 원격 저장소), upstream(공동 원격 저장소)로 저장소를 연결한다.
+- 코드 리뷰를 통해 팀원 2명 이상의 approve 후 merge한다.
+
+### 💡 브랜치 전략
+- main : 배포되는 브랜치
+- develop : 배포 버전을 준비하는 브랜치
